@@ -1,0 +1,101 @@
+Qno,Marked,Correct,IsCorrect,Subject
+1,b,a,0,Python
+2,d,c,0,Python
+3,b,c,0,Python
+4,a,c,0,Python
+5,d,c,0,Python
+6,c,a,0,Python
+7,c,c,1,Python
+8,b,c,0,Python
+9,a,b,0,Python
+10,b,c,0,Python
+11,b,a,0,Python
+12,b,a,0,Python
+13,c,d,0,Python
+14,b,a,0,Python
+15,d,b,0,Python
+16,b,"a,b,c,d",0,Python
+17,a,c,0,Python
+18,a,d,0,Python
+19,a,a,1,Python
+20,b,b,1,Python
+21,c,a,0,EDA
+22,b,d,0,EDA
+23,d,b,0,EDA
+24,b,a,0,EDA
+25,b,c,0,EDA
+26,b,b,1,EDA
+27,a,a,1,EDA
+28,b,b,1,EDA
+29,b,d,0,EDA
+30,d,c,0,EDA
+31,b,c,0,EDA
+32,c,a,0,EDA
+33,b,b,1,EDA
+34,b,c,0,EDA
+35,b,a,0,EDA
+36,a,a,1,EDA
+37,d,d,1,EDA
+38,b,b,1,EDA
+39,b,a,0,EDA
+40,b,b,1,EDA
+41,b,c,0,SQL
+42,d,c,0,SQL
+43,c,c,1,SQL
+44,c,b,0,SQL
+45,a,b,0,SQL
+46,d,a,0,SQL
+47,b,c,0,SQL
+48,c,b,0,SQL
+49,c,d,0,SQL
+50,c,a,0,SQL
+51,c,c,1,SQL
+52,b,b,1,SQL
+53,d,c,0,SQL
+54,d,c,0,SQL
+55,a,a,1,SQL
+56,d,b,0,SQL
+57,b,b,1,SQL
+58,a,a,1,SQL
+59,a,"a,b",0,SQL
+60,b,b,1,SQL
+61,b,b,1,POWER BI
+62,c,c,1,POWER BI
+63,b,a,0,POWER BI
+64,b,b,1,POWER BI
+65,d,c,0,POWER BI
+66,b,b,1,POWER BI
+67,d,b,0,POWER BI
+68,a,c,0,POWER BI
+69,c,c,1,POWER BI
+70,a,b,0,POWER BI
+71,b,b,1,POWER BI
+72,b,b,1,POWER BI
+73,b,d,0,POWER BI
+74,a,b,0,POWER BI
+75,c,a,0,POWER BI
+76,c,b,0,POWER BI
+77,-,b,0,POWER BI
+78,"c,d",b,0,POWER BI
+79,a,b,0,POWER BI
+80,a,b,0,POWER BI
+81,c,a,0,Statistics
+82,d,b,0,Statistics
+83,d,c,0,Statistics
+84,a,b,0,Statistics
+85,c,c,1,Statistics
+86,b,b,1,Statistics
+87,-,b,0,Statistics
+88,"b,d",b,0,Statistics
+89,b,a,0,Statistics
+90,a,b,0,Statistics
+91,b,c,0,Statistics
+92,b,b,1,Statistics
+93,b,c,0,Statistics
+94,b,b,1,Statistics
+95,d,b,0,Statistics
+96,c,c,1,Statistics
+97,b,c,0,Statistics
+98,a,a,1,Statistics
+99,c,b,0,Statistics
+100,c,c,1,Statistics
